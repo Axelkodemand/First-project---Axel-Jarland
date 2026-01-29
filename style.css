@@ -149,3 +149,11 @@ footer {
         gap: 10px;
     }
 }
+/* Markering af den side man er på */
+nav a.active {
+    background-color: #002d5a;
+    /* En lidt mørkere blå end resten */
+    color: #ffd700;
+    /* Guld farve for at skille sig ud */
+    border-bottom: 2px solid #ffd700;
+}
